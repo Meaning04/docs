@@ -358,6 +358,66 @@ ms: {
       },
     },
 
+    // --- Dutch Version ---
+    nl: {
+      label: "Nederlands",
+      lang: "nl",
+      link: "/nl/",
+      title: "AgentRouter Integratiegids",
+      description: "AgentRouter Integratiegids",
+      themeConfig: {
+        lastUpdated: {
+          text: "Laatst bijgewerkt",
+        },
+        search: {
+          provider: "local",
+        },
+        nav: [
+          { text: "Home", link: "/nl/" },
+          { text: "Discord", link: "https://discord.gg/mvjP2U3cY2" },
+          {
+            text: "Registreer bij AgentRouter",
+            link: "https://agentrouter.org/register?aff=IPN5",
+          },
+          {
+            text: "Volg ons op X",
+            link: "https://x.com/agentrouter",
+          },
+          { text: "Aan de slag", link: "/nl/start" },
+          {
+            text: "Hulpmiddelengidsen",
+            items: [
+              { text: "Claude Code", link: "/nl/start" },
+              { text: "OpenAI Codex", link: "/nl/codex" },
+              { text: "Gemini Cli", link: "/nl/gemini" },
+              { text: "RooCode", link: "/nl/roocode" },
+              { text: "Qwen Code", link: "/nl/qwencode" },
+            ],
+          },
+        ],
+        sidebar: [
+          {
+            text: "Aan de slag",
+            items: [
+              { text: "Gebruiken met Claude Code", link: "/nl/start" },
+              { text: "Gebruiken met Codex", link: "/nl/codex" },
+              { text: "Gebruiken met Gemini Cli", link: "/nl/gemini" },
+              { text: "Gebruiken met RooCode", link: "/nl/roocode" },
+              { text: "Gebruiken met Kilocode", link: "/nl/kilocode" },
+              { text: "Gebruiken met Qwen Code", link: "/nl/qwencode" },
+            ],
+          },
+          {
+            text: "Contact",
+            items: [{ text: "Neem contact met ons op", link: "/nl/contact" }],
+          },
+        ],
+        footer: {
+          copyright: "AgentRouter.org",
+        },
+      },
+    },
+
   },
 });
 
